@@ -5,7 +5,7 @@ REST API for managing fruit orders from customers, built with Spring Boot and Mo
 ## Technologies
 
 - Java 21
-- Spring Boot 3.3
+- Spring Boot
 - Spring Data MongoDB
 - Bean Validation
 - Maven
@@ -76,7 +76,7 @@ MongoDB will be available on `localhost:27017`.
 ./mvnw spring-boot:run
 ```
 
-The API will be available at `http://localhost:8080`.
+The API will be available at `http://localhost:9000`.
 
 ### 3. Stop MongoDB
 
@@ -89,8 +89,6 @@ docker compose down
 ```bash
 ./mvnw test
 ```
-
-Tests use an embedded MongoDB (Flapdoodle) that starts and stops automatically — no Docker needed.
 
 The project includes two levels of testing:
 
