@@ -1,6 +1,5 @@
 package cat.itacademy.s04.t02.n03.fruit_order_api.controllers;
 
-
 import cat.itacademy.s04.t02.n03.fruit_order_api.model.Order;
 import cat.itacademy.s04.t02.n03.fruit_order_api.model.OrderItem;
 import cat.itacademy.s04.t02.n03.fruit_order_api.repository.OrderRepository;
